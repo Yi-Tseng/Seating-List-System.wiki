@@ -1,3 +1,1 @@
-Welcome to the Seating list system wiki!
-
-* Configuration
+[Configuration](https://github.com/TakeshiTseng/SitconSeatingChart/wiki/Configuration)
