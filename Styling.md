@@ -5,6 +5,8 @@ The configuration file of styling is located at public/stylesheets/config.less
 
 Configuration file is written by using [less](http://lesscss.org/).
 
+![styling](https://github.com/TakeshiTseng/SitconSeatingChart/blob/master/styling.png)
+
 Details:
 
 * background
